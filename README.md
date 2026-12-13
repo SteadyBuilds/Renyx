@@ -444,6 +444,6 @@ docs/
 
 <div align="center">
 
-**Built by [@steadybuilds](https://github.com/steadybuilds)** · RENYX Engine v3.0.0
+**Built by [@SteadyBuilds](https://github.com/SteadyBuilds)** · RENYX Engine v3.0.0
 
 </div>
