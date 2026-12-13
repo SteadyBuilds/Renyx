@@ -1,0 +1,19 @@
+x-episode1/x-ep1_02_meet_lily.rpy|slot=b17b0222b5188a8687ab|line=100|sd1_span_count_mismatch:1_to_0|l: Umm... Ahem. Tum [name] ho na?
+x-episode1/x-ep1_19_sexy_customer.rpy|slot=7780368c8864d2191b3d|line=121|sd1_span_count_mismatch:1_to_0|customer: Huff...
+x-episode1/x-ep1_19_sexy_customer.rpy|slot=bf19c273e4f8d1bbe6a5|line=180|sd1_span_count_mismatch:1_to_0|customer: Bas... Huff...
+x-episode1/x-ep1_23_roadtrip_sue.rpy|slot=c4222cbc86c220103b8c|line=75|banned_bhai|sue: Usne mere dad ke bhai, Uncle Charlie se shaadi ki thi.
+x-episode2/x-ep2_04b_roof.rpy|slot=c32a0f4d41eb60a753a8|line=23|banned_bhai|simon: Aur meri mom ne kabhi kisi bhai ya behen ka zikr nahi kiya.
+x-episode3/x-ep3_04_challenge.rpy|slot=bf4b053104bdd2f49151|line=351|honorific_3p_for_mc|angela: Agar tum chaho toh inke sath khel sakte ho.
+x-episode3/x-ep3_08_bookstore.rpy|slot=f2b142dfd7bea8174159|line=38|honorific_3p_for_mc|chloe: Author ne is event ko use karke announce kiya ki wo retire ho rahe hain.
+x-episode3/x-ep3_22_van6.rpy|slot=f13cda033e99a0d92f64|line=99|sd1_span_count_mismatch:1_to_0|dylan: Haah... Main bahut thak gaya hu. Main tum dono ko drop karke seedha ghar ja raha hu, theek hai?
+x-episode3/x-ep3_24_chloesex.rpy|slot=3797fa87ee9ae016a144|line=132|honorific_3p_for_mc|chloe: Yeh soch kar ki woh bina kisi warning ke achanak aa sakte hain?
+x-episode4/x-ep4_02_phonemom.rpy|slot=86770e6cf34045654e94|line=27|mc_register_to_debra:must_use_aap|simon: Main bilkul theek hu, mom. Aap batao, aap kaisi ho?
+x-episode4/x-ep4_02_phonemom.rpy|slot=c3ca66d16a2a005ffca9|line=86|wrong_addressee_gender_agreement:fem_to_male|mother: Toh main us pal ka wait kar rahi thi jab tum bhi unhi sachaiyon ke saamne aaoge jiske saamne main aayi thi.
+x-episode4/x-ep4_02_phonemom.rpy|slot=9118a0584112d5c3ece9|line=89|honorific_3p_for_mc|mother: Woh chale gaye hain, beta!
+x-episode4/x-ep4_09_susanhome.rpy|slot=2936487ff6a1cbdd7b70|line=114|sd1_span_count_mismatch:1_to_0|susan: Haah... Sue, please...
+x-episode5/x-ep5_07_alyssaday.rpy|slot=0d521704a42bdf86b316|line=71|honorific_3p_for_mc|alyssa: Unhone us saal kisi aur group ko select kar liya tha, par main wahan itni der ruki ki us ladki ko aas-paas bhaagte hue dekh sakun.
+x-episode5/x-ep5_08_universitydylan.rpy|slot=8b74fbaea5593ae0201d|line=55|honorific_3p_for_mc|dylan: Unhone mujhe bhi \"The Test\" try nahi karne diya.
+x-episode5/x-ep5_11_gabbyclass.rpy|slot=85561aa35b42845dfd9d|line=53|honorific_3p_for_mc|gabby: Aur jo yahan hain bhi, woh so rahe hain.
+x-episode5/x-ep5_17_lilysex.rpy|slot=ff260c0df4a0d7262169|line=7|honorific_3p_for_mc|lily: ...woh sab pa sakte hain jo humein chahiye.
+x-episode5/x-ep5_17_lilysex.rpy|slot=1bcf7f82a80c64bdea78|line=77|sd1_span_count_mismatch:1_to_0|simon: Haah... Main saans le pa raha hoon.
+x-episode5/x-ep5_26_theball.rpy|slot=050bab2ee0563aa1b90f|line=195|sd1_span_count_mismatch:1_to_0|man: Cough. Maine use bola tha ki mujhe kisi help ki zaroorat nahi hai.

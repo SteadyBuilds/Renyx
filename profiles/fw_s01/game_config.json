@@ -1,0 +1,374 @@
+{
+  "game_id": "fw01",
+  "game_title": "FreshWomen",
+  "mc_gender": "male",
+  "source_port_vendor": null,
+  "preserve_source_relationships": true,
+  "branch_policy": "smart_diff",
+  "code_unifier_enabled": false,
+  "repo_paths": {
+    "target_sub": "renyx_in/fw/x-game",
+    "target_fallback": "renyx_in/fw",
+    "output_prefix": "renyx_out/fw"
+  },
+  "characters": {
+    "mc": {
+      "role": "protagonist/college_freshman",
+      "gender": "male",
+      "register": "peer",
+      "addresses_mc": false,
+      "mc_register_to": "self",
+      "calls_mc": "[player_name]",
+      "notes": "Simon — Minerva Bay College freshman investigating his missing dad Fred after a car crash and partial memory loss."
+    },
+    "debra": {
+      "role": "mother/family",
+      "gender": "female",
+      "register": "elder_family",
+      "addresses_mc": true,
+      "mc_register_to": "aap",
+      "calls_mc": "[player_name]",
+      "notes": "Simon's biological mother (Mom). Simon addresses her as Mom + aap; she calls him [player_name] or beta + tum."
+    },
+    "fred": {
+      "role": "father/family",
+      "gender": "male",
+      "register": "elder_family",
+      "addresses_mc": true,
+      "mc_register_to": "aap",
+      "calls_mc": "[player_name]",
+      "notes": "Simon's missing biological father (Dad). Simon refers to him as Dad with aap/respect."
+    },
+    "alyssa": {
+      "role": "barista/dance_instructor/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Confident barista and dance instructor at the local coffee shop; bold, flirty, passionate."
+    },
+    "chloe": {
+      "role": "classmate/bookworm/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Bookworm and book club member at Minerva Bay College; studious outside, curious and adventurous with Simon."
+    },
+    "julia": {
+      "role": "gamer/peer/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Energetic arcade gamer; playful, expressive, competitive, and easily jealous of rivals."
+    },
+    "sue": {
+      "role": "susan_niece/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Susan's niece; blunt and cold exterior at first, warms up once Simon earns her trust."
+    },
+    "emily": {
+      "role": "mystery_contact/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Guarded, attractive key figure linked to Fred's disappearance and the wider conspiracy."
+    },
+    "lily": {
+      "role": "landlady/mentor/love_interest",
+      "gender": "female",
+      "register": "mature_peer",
+      "addresses_mc": true,
+      "mc_register_to": "aap_or_tum",
+      "calls_mc": "[player_name]",
+      "notes": "Simon's mature, practical landlady in Minerva Bay; Simon uses tum or polite aap depending on scene tone."
+    },
+    "susan": {
+      "role": "sue_aunt/employer/love_interest",
+      "gender": "female",
+      "register": "mature_peer",
+      "addresses_mc": true,
+      "mc_register_to": "aap_or_tum",
+      "calls_mc": "[player_name]",
+      "notes": "Sue's aunt, connected to Hell's Angel deliveries and Simon's family past; Simon uses tum or polite aap."
+    },
+    "donna": {
+      "role": "mature_social/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Season 2/3 confident, commanding woman; bold and self-assured."
+    },
+    "laura": {
+      "role": "social_circle/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Season 2/3 stylish, poised, sharp-minded love interest."
+    },
+    "charlotte": {
+      "role": "social_circle/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Season 2/3 composed, elegant character who opens up passionately with Simon."
+    },
+    "himiko": {
+      "role": "campus_social/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Season 2/3 distinct, charming, playful love interest."
+    },
+    "riko": {
+      "role": "campus_social/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Season 2/3 energetic, spirited, fun-loving hangout partner."
+    },
+    "naomi": {
+      "role": "social_circle/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Season 2/3 bold, direct, unfiltered love interest."
+    },
+    "brooke": {
+      "role": "college_peer/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Season 2/3 modern, outgoing college girl in Simon's campus/party circle."
+    },
+    "dylan": {
+      "role": "best_friend/wingman",
+      "gender": "male",
+      "register": "bro",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Simon's loyal college best friend and wingman; casual bro banter (bhai/yaar/bro allowed between Simon and Dylan)."
+    },
+    "gabby": {
+      "role": "hells_angel_delivery/love_interest",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Lively, street-smart Hell's Angel and local delivery partner; expanded romance in S2/S3."
+    },
+    "devilla": {
+      "role": "hells_angel_enforcer/rival_ally",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Bold, confrontational Hell's Angel insider; high-drama loyalty tests and tension."
+    },
+    "angela": {
+      "role": "hells_angel_acquaintance",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Friendly, approachable recurring character around Hell's Angel hangouts."
+    },
+    "ms. watson": {
+      "role": "college_professor/authority",
+      "gender": "female",
+      "register": "authority",
+      "addresses_mc": true,
+      "mc_register_to": "aap",
+      "calls_mc": "[player_name]",
+      "notes": "Minerva Bay College professor; Simon strictly uses aap (Ms. Watson), she uses tum to Simon."
+    },
+    "brenda": {
+      "role": "college_staff/authority",
+      "gender": "female",
+      "register": "authority",
+      "addresses_mc": true,
+      "mc_register_to": "aap",
+      "calls_mc": "[player_name]",
+      "notes": "Minerva Bay College administrative/faculty staff; Simon uses aap, she uses tum."
+    },
+    "mr. anderson": {
+      "role": "college_professor/authority",
+      "gender": "male",
+      "register": "authority",
+      "addresses_mc": true,
+      "mc_register_to": "aap",
+      "calls_mc": "[player_name]",
+      "notes": "Minerva Bay College professor/faculty authority; Simon strictly uses aap, he uses tum."
+    },
+    "tori": {
+      "role": "college_peer",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Spirited Minerva Bay college girl in campus/party scenes."
+    },
+    "camila": {
+      "role": "college_peer",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Vibrant recurring student in campus social events."
+    },
+    "mia": {
+      "role": "college_peer",
+      "gender": "female",
+      "register": "peer",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Recurring background/side peer in Minerva Bay student circle."
+    },
+    "brad": {
+      "role": "frat_rival",
+      "gender": "male",
+      "register": "rival",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Classic frat jock and campus rival; competitive/confrontational dynamic with Simon."
+    },
+    "zack": {
+      "role": "frat_rival",
+      "gender": "male",
+      "register": "rival",
+      "addresses_mc": true,
+      "mc_register_to": "tum",
+      "calls_mc": "[player_name]",
+      "notes": "Brad's frat buddy and recurring campus antagonist."
+    }
+  },
+  "character_aliases": {
+    "player": "mc",
+    "simon": "mc",
+    "mom": "debra",
+    "mother": "debra",
+    "dad": "fred",
+    "father": "fred",
+    "watson": "ms. watson",
+    "ms watson": "ms. watson",
+    "miss watson": "ms. watson",
+    "prof watson": "ms. watson",
+    "professor watson": "ms. watson",
+    "anderson": "mr. anderson",
+    "mr anderson": "mr. anderson",
+    "prof anderson": "mr. anderson",
+    "professor anderson": "mr. anderson"
+  },
+  "canonical_placeholders": {},
+  "player_alias_placeholders": [
+    "simon_name",
+    "mc_name"
+  ],
+  "allowed_brother_characters": [
+    "dylan"
+  ],
+  "no_aunty_characters": [
+    "debra",
+    "lily",
+    "susan",
+    "ms. watson",
+    "brenda"
+  ],
+  "no_maam_characters": [
+    "debra",
+    "lily",
+    "susan"
+  ],
+  "forbidden_relations": [],
+  "forbidden_kinship_terms_to_mc": [],
+  "intimacy_only_terms": [
+    "mommy"
+  ],
+  "male_only_terms": [
+    "chhaati"
+  ],
+  "global_banned_terms": [
+    "chuchi",
+    "chuchiyan",
+    "chunchi"
+  ],
+  "female_banned_male_slang": [
+    "saala",
+    "saale",
+    "saali",
+    "sala",
+    "behenchod",
+    "bhenchod",
+    "madarchod",
+    "chutiya",
+    "bkl",
+    "bsdk",
+    "bhosdike",
+    "laude"
+  ],
+  "male_banned_exclamations": [
+    "haaye"
+  ],
+  "extra_literary_or_stiff_words": [],
+  "remove_literary_or_stiff_words": [],
+  "extra_urban_allowlist": [
+    "freshman",
+    "freshmen",
+    "frat",
+    "arcade",
+    "barista",
+    "bookstore",
+    "delivery",
+    "deliveries",
+    "dean",
+    "conspiracy",
+    "clues"
+  ],
+  "remove_urban_allowlist": [],
+  "ui_and_universal_exempt_lines": [],
+  "force_translate_terms": [
+    "simon",
+    "debra",
+    "fred",
+    "watson",
+    "anderson"
+  ],
+  "stage1_preswap_rules": [],
+  "prompt_overrides": {
+    "extra_translate_rules": "- Protagonist is Simon (`[player_name]`), a MALE freshman at Minerva Bay College. Keep all 1st-person MC verbs/adjectives strictly masculine (`Main dekh raha hu`, `Main thak gaya tha`).\n- Preserve all source family & social relationships faithfully: Debra is Simon's biological mother (Mom), Fred is his missing father (Dad), Sue is Susan's niece, Lily is Simon's landlady, and Dylan is Simon's best friend/bro.\n- Never allow `tu`/`tera`/`tujhe` toward Simon (`[player_name]`) from any speaker — always render 2nd-person address to Simon using `tum` + masculine plural verbs (`tum kaise ho`, `tum samajhte ho`).",
+    "extra_critic_rules": "- Verify Simon (`[player_name]`) always uses masculine 1st-person verbs/adjectives and all characters address Simon with `tum` + masculine agreement (never `tu` and never feminine verbs for Simon).\n- Verify Simon uses `aap` strictly for Debra (`Mom`), Fred (`Dad`), `Ms. Watson`, `Brenda`, and `Mr. Anderson`; `tum` or `aap` for `Lily` and `Susan`; and `tum` for all peers/love interests.",
+    "extra_repair_rules": "- Ensure Simon (`[player_name]`) has strictly masculine 1st-person agreement, `aap` toward Debra/Fred/faculty (`Ms. Watson`, `Brenda`, `Mr. Anderson`), and `tum` (never `tu`) from every character speaking to Simon."
+  }
+}

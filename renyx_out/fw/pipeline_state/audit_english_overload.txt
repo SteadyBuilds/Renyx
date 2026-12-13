@@ -1,0 +1,191 @@
+x-episode1/x-ep1_02_meet_lily.rpy|slot=519d6ec888c638aa25db|line=36|copied_alien_english:default,name|narrator: Nahi, default name hi theek hai
+x-episode1/x-ep1_02_meet_lily.rpy|slot=501756e1dedb80bfbd42|line=140|copied_alien_english:train,station|simon: (Sahi hai. Inhone train station pe apne driver ko bheja tha mujhe lane ke liye.)
+x-episode1/x-ep1_06_bookstore.rpy|slot=8615b3a8b5a8da730772|line=34|copied_alien_english:semester,freshwoman|unknown_chloe: Maine pichle semester se start kiya tha, toh matlab tum mujhe freshwoman keh sakte ho.
+x-episode1/x-ep1_06_bookstore.rpy|slot=9227e18ab4691812a695|line=97|copied_alien_english:fiction|simon: Mujhe fiction zyada pasand hai.
+x-episode1/x-ep1_06_bookstore.rpy|slot=5281412c7af3e2a26648|line=99|copied_alien_english:fiction|chloe: Sach mein? Science fiction? Fantasy? Ya epics?
+x-episode1/x-ep1_06_bookstore.rpy|slot=fa658b9fcf1b0dc27623|line=106|copied_alien_english:fiction|simon: Main zyadatar non-fiction padhta hu.
+x-episode1/x-ep1_06_bookstore.rpy|slot=2d19286955e4273314c4|line=144|copied_alien_english:members|chloe: Abhi ke liye, hamare paas bas teen members hain.
+x-episode1/x-ep1_07_cafe.rpy|slot=98c4375cd6c6f0672d11|line=28|copied_alien_english:dance,routine|narrator: Tumhara matlab us dance routine se hai?
+x-episode1/x-ep1_07_cafe.rpy|slot=c8ca42b2e15a64a0a295|line=43|copied_alien_english:menu|alyssa: Oh! Toh kya tum hamara menu dekhna chahte ho?
+x-episode1/x-ep1_07_cafe.rpy|slot=936d6e7208ec5f250fe9|line=50|copied_alien_english:affogato|prot: Mera matlab, ye affogato aakhir hota kya hai?
+x-episode1/x-ep1_07_cafe.rpy|slot=eed99c4dcf1a27f3e3a8|line=52|copied_alien_english:vanilla,espresso,shot|alyssa: Ye vanilla ice cream ke upar espresso ka ek shot daal kar banta hai.
+x-episode1/x-ep1_07_cafe.rpy|slot=e0fbcbbd8ccc1e18b76c|line=88|copied_alien_english:sandwich|alyssa: Lunch ke time phir rush ho jayega jab log sandwich ya kuch meetha khane aayenge.
+x-episode1/x-ep1_07_cafe.rpy|slot=d86c7eb360cd8bb81a9f|line=178|copied_alien_english:dancer|prot: Tum bilkul professional dancer lagti ho.
+x-episode1/x-ep1_07_cafe.rpy|slot=826e752502195946c34f|line=186|copied_alien_english:dance|alyssa: Main ek dance team ka hissa hu.
+x-episode1/x-ep1_07_cafe.rpy|slot=9209d33411edd583a228|line=192|copied_alien_english:dance|alyssa: Hum har Thursday raat ko dance classes rakhte hain.
+x-episode1/x-ep1_07_cafe.rpy|slot=277cf04185e4430027e2|line=207|copied_alien_english:studio,dance|alyssa: Agar tum mere studio mein kam se kam ek dance class ke liye haan keh do toh.
+x-episode1/x-ep1_08_mall_games.rpy|slot=e88d96749e69856d0048|line=69|copied_alien_english:machine|julia: Main machine mein apne naam daal deti hu. Tumhara naam kya hai?
+x-episode1/x-ep1_08_mall_games.rpy|slot=775a6edd04401d184138|line=168|copied_alien_english:exchange,program|simon: Wahan kya kar rahi thi tum? Agar student exchange program tha, toh pakka tum padhai mein bahut tez hogi!
+x-episode1/x-ep1_14_dreams.rpy|slot=464e7f155fb3f04d6d5a|line=141|copied_alien_english:imagination|simon: Aur tumhe yeh kaise pata? Tum toh bas meri imagination ho.
+x-episode1/x-ep1_17_college_library.rpy|slot=8e299bffdbc69a0ae6bc|line=69|copied_alien_english:magazine|simon: Yeh kisi magazine ke cover pe kya kar rahi hain?
+x-episode1/x-ep1_17_college_library.rpy|slot=8a29928f952fadf5ca60|line=72|copied_alien_english:article|simon: Main main article check karke dekhta hu.
+x-episode1/x-ep1_17_college_library.rpy|slot=5f9d183761643a7a9604|line=81|copied_alien_english:magazine|simon: Haan. Meri boss is purani magazine ke cover pe hai.
+x-episode1/x-ep1_17_college_library.rpy|slot=d51bb4b68c2111118b14|line=82|copied_alien_english:article|simon: Par is article mein unke baare mein zyada kuch nahi likha.
+x-episode1/x-ep1_19_sexy_customer.rpy|slot=6047e3cfd21143972a3a|line=37|copied_alien_english:muscle|customer: Ye lo! Mujhe abhi ek muscle ki gaanth mil gayi.
+x-episode1/x-ep1_20_alyssa_streets.rpy|slot=587faabc7ca8112772c7|line=33|copied_alien_english:dance|simon: Toh, aaj raat dance classes nahi hain?
+x-episode1/x-ep1_20_alyssa_streets.rpy|slot=16a5cd58c8d22e84c5c8|line=81|copied_alien_english:flash|simon: Par woh sab bas achanak flash ki tarah aate hain.
+x-episode1/x-ep1_20_alyssa_streets.rpy|slot=45e1a95b4b23318748e8|line=130|copied_alien_english:scars|alyssa: Battle scars. Mujhe ye pasand aaya.
+x-episode1/x-ep1_20_alyssa_streets.rpy|slot=61cb87f743cf82958e39|line=138|copied_alien_english:dance|alyssa: Meri dance dekhne aana. Tabhi baat barabar hogi.
+x-episode1/x-ep1_20_alyssa_streets.rpy|slot=86abc861f4938e91f4ba|line=150|copied_alien_english:dance|simon: Wohi dance.
+x-episode1/x-ep1_23_roadtrip_sue.rpy|slot=ae4f9a3c287041feec99|line=51|copied_alien_english:magazine|simon: Maine use ek business magazine ke cover pe dekha tha.
+x-episode1/x-ep1_23_roadtrip_sue.rpy|slot=59e23819b84db6e8ff2f|line=55|copied_alien_english:magazine|simon: Haan. Wo ek purani magazine thi jo mujhe college ki library mein mili thi.
+x-episode1/x-ep1_23_roadtrip_sue.rpy|slot=8a8c2b68111393720b8e|line=60|copied_alien_english:magazine|simon: Par mere dost ne kaha tha ki wo magazine is shehar ke ameer aur influential logon mein kaafi famous hai.
+x-episode1/x-ep1_24_beach_house_fr.rpy|slot=0b0981cafcddefbcbe8e|line=12|copied_alien_english:suitcase|narrator: Objective: Suitcase dhoondho!
+x-episode1/x-ep1_24_beach_house_fr.rpy|slot=3b5528533a3b5fe78740|line=13|copied_alien_english:objects|narrator: Explore karne ke liye doors aur objects par click karo.
+x-episode1/x-ep1_24_beach_house_fr.rpy|slot=33053515283379bc592d|line=33|copied_alien_english:masquerade,mask|simon: (Masquerade party ke liye mask lag raha hai.)
+x-episode1/x-ep1_24_beach_house_fr.rpy|slot=42e6d9be64cc355599b4|line=58|copied_alien_english:boxes|simon: (Boxes pack hain. Inhe kholna theek nahi hoga.)
+x-episode1/x-ep1_24_beach_house_fr.rpy|slot=01123b0ec39b4d52451b|line=105|copied_alien_english:notification|simon: (Main iska lock toh nahi khol sakta, par iska latest notification zaroor padh sakta hu.)
+x-episode1/x-ep1_24_beach_house_fr.rpy|slot=1c1a280ae6c889ecc90d|line=113|copied_alien_english:favorite|simon: (Lagta hai ye iska favorite toy hai.)
+x-episode1/x-ep1_24_beach_house_fr.rpy|slot=62038772cbe02beb86b2|line=125|copied_alien_english:notebook,handwriting|simon: (Ek notebook jis par Susan ki handwriting hai.)
+x-episode1/x-ep1_24_beach_house_fr.rpy|slot=321f889f46d3115ea105|line=167|copied_alien_english:roam|narrator: Kya tumhe sach mein free roam khatam karna hai?
+x-episode1/x-ep1_24_beach_house_fr.rpy|slot=0a02d5cd454b47d2c242|line=169|copied_alien_english:roam|narrator: Haan, free roam khatam karo
+x-episode1/x-ep1_24_bhfr_dylan.rpy|slot=028ba685befd7eae1830|line=13|copied_alien_english:magazine|simon: Hey, yaad hai wo magazine ke cover wali milf?
+x-episode1/x-ep1_24_bhfr_dylan.rpy|slot=3299a659fc168ee1a642|line=25|copied_alien_english:leather|simon: Yeh dildos aur leather ke kapdo se bhari hui hai.
+x-episode1/x-ep1_25_sue_beach.rpy|slot=1bbf842d31cce9416490|line=44|copied_alien_english:frame|simon: Wahan ek photo frame tha par usme tasveer nahi thi.
+x-episode1/x-ep1_29_the_car.rpy|slot=0a78edd921dacfe27d27|line=22|copied_alien_english:station|cop: Main tumhe police station le ja rahi hu.
+x-episode2/x-ep2_02_chloecall.rpy|slot=9b71b645f3e3a2dd9ce4|line=22|copied_alien_english:deny|simon: Main is baat ko confirm ya deny nahi kar sakta.
+x-episode2/x-ep2_02_chloecall.rpy|slot=44b70fb4e47f44a21960|line=34|copied_alien_english:investigator|chloe: Shayad Dylan theek keh raha tha. Mujhe lagta hai mujhe private investigator ban jana chahiye.
+x-episode2/x-ep2_02_chloecall.rpy|slot=b3d1016eba792ae17bcf|line=50|copied_alien_english:coma|chloe: Mujhe us incident ke baare mein pata chal gaya... aur coma ke baare mein bhi.
+x-episode2/x-ep2_02_chloecall.rpy|slot=20d134685500daaf6a88|line=59|copied_alien_english:superpowers|chloe: Kya tumhe koi superpowers mil gayi kya?!
+x-episode2/x-ep2_02_chloecall.rpy|slot=96e3db50eb095b2d636c|line=66|copied_alien_english:superpower|simon: Yeh... koi khaas superpower toh nahi lag rahi.
+x-episode2/x-ep2_02_chloecall.rpy|slot=99b4c7d9cf6596d6a4fe|line=71|copied_alien_english:traumatic|simon: Woh kaafi darawana aur traumatic experience tha.
+x-episode2/x-ep2_02_chloecall.rpy|slot=abcb39ae80d5769df4b9|line=121|copied_alien_english:name|simon: Yeh toh Lily ka last name hai...
+x-episode2/x-ep2_02_chloecall.rpy|slot=7128335ddae90f2cfda8|line=185|copied_alien_english:traffic|chloe: Tumhe toh pata hi hai, movies mein jaise hota hai jab police kisi ko check karti hai aur pata chalta hai ki uske record mein ek bhi traffic ticket nahi hai.
+x-episode2/x-ep2_04b_roof.rpy|slot=bcd2d061a3e08ec3e83a|line=15|copied_alien_english:siblings|alyssa: Kya tumhare koi siblings hain, [name]?
+x-episode2/x-ep2_04b_roof.rpy|slot=ebd185ee1665ee67bb61|line=22|copied_alien_english:siblings|simon: Mera matlab hai, mujhe yaad nahi ki mere kabhi koi siblings the.
+x-episode2/x-ep2_05b_julia_play.rpy|slot=beb439ea5398ae38acc7|line=42|copied_alien_english:tarantula|julia: Spiders cool hoti hain. Kaash mere paas pet tarantula hota.
+x-episode2/x-ep2_05b_julia_play.rpy|slot=dde85873d4a0e42f26e1|line=101|copied_alien_english:version|julia: Waisa hi samajh lo. Yeh iska mera custom version hai. Pehle wali bohot boring thi.
+x-episode2/x-ep2_05b_julia_play.rpy|slot=89c95fbb7a30fa3fa094|line=102|copied_alien_english:default|julia: Mera design kiya hua yeh version hi default skin hona chahiye.
+x-episode2/x-ep2_05b_julia_play.rpy|slot=69f912a8f38b28bdd162|line=130|copied_alien_english:poker|simon: (Yeh toh ek tarah ka strip poker ho gaya.)
+x-episode2/x-ep2_05b_julia_play.rpy|slot=6506c0b9255191d55425|line=141|copied_alien_english:vending,machine|julia: Maine bahar ek vending machine dekhi thi.
+x-episode2/x-ep2_05b_julia_play.rpy|slot=45b0a2ddb2dbb943aca4|line=170|copied_alien_english:tattoo|julia: Yeh koi tattoo hai kya?
+x-episode2/x-ep2_05b_julia_play.rpy|slot=25ca0640c8932608964c|line=174|copied_alien_english:tattoo|simon: Woh koi tattoo nahi hai.
+x-episode2/x-ep2_05d_vending_machine.rpy|slot=eab1d22447d61bdaad96|line=7|copied_alien_english:vending,machine|simon: Woh vending machine kahan thi yaar?
+x-episode2/x-ep2_05d_vending_machine.rpy|slot=ca66b62ce396fb4bfa28|line=96|copied_alien_english:vending,machine|simon: Toh, woh vending machine exactly kahan par hai?
+x-episode2/x-ep2_07_sue_conversation.rpy|slot=d051b446dd0fa6b0dbc3|line=23|copied_alien_english:curious|simon: (Yeh sach mein kaafi curious lag rahi hai!)
+x-episode2/x-ep2_07_sue_conversation.rpy|slot=95e1e582c3d381c91e56|line=110|copied_alien_english:boxes|sue: Hum boxes nahi khol sakte!
+x-episode2/x-ep2_08_sue_sexy.rpy|slot=c11467aa666e465efbca|line=93|copied_alien_english:attitude|simon: Itna attitude dikhane ke baad bhi main tumhare sath hamesha achha raha hu.
+x-episode2/x-ep2_09_ending.rpy|slot=4bc6096969d55443ebaf|line=30|copied_alien_english:unlock|simon: Kya tum mere liye screen unlock kar sakti ho please?
+x-episode2/x-ep2_09_ending.rpy|slot=7b6c0b5d832c86467372|line=104|copied_alien_english:uncle|simon: (Sue... Uske uncle... Kya yeh sab meri galti thi?)
+x-episode3/x-ep3_01_the_ride.rpy|slot=2ebf4326bd05e4c89f9d|line=195|copied_alien_english:dance|simon: (Tyler wahi ladka hai na jiska dance practice ke waqt ghutna mud gaya tha.)
+x-episode3/x-ep3_02_dylan_call.rpy|slot=33f5ba9193fe9ecc2599|line=36|copied_alien_english:station|simon: Hold up, police station?
+x-episode3/x-ep3_02_dylan_call.rpy|slot=b818707284f79d0154b9|line=37|copied_alien_english:station|simon: Tum usi police station ki baat kar rahe ho?
+x-episode3/x-ep3_03_back_to_the_station.rpy|slot=45583a328ba13f6663ba|line=26|copied_alien_english:bail|dylan: Mera bail karwao, aur yahan se dafa hote hain.
+x-episode3/x-ep3_03_back_to_the_station.rpy|slot=37ed1b34fd24e6aa9719|line=99|copied_alien_english:detain|simon: Itni choti si galti ke liye isko detain karna bilkul theek nahi hai.
+x-episode3/x-ep3_03_back_to_the_station.rpy|slot=9182129a3d66b0143c63|line=142|copied_alien_english:bail|devilla: Usne tumhe pehle hi bata diya. Bas bail bhar do.
+x-episode3/x-ep3_03_back_to_the_station.rpy|slot=742ee053e165cb429014|line=144|copied_alien_english:station|simon: Acha ji... Ye toh koi asli police station bhi nahi hai!
+x-episode3/x-ep3_03_back_to_the_station.rpy|slot=bc5a04f500efdf36c67d|line=148|copied_alien_english:amount|angela: Yeh lo. Jitna amount tumhe pay karna chahiye.
+x-episode3/x-ep3_03_back_to_the_station.rpy|slot=bd498cc6847864e76825|line=173|copied_alien_english:erotic,triathlon|dylan: Ye test ek aise erotic triathlon jaisa hai jahan sirf sabse strong log end tak pahonchte hain.
+x-episode3/x-ep3_04_challenge.rpy|slot=1b1954bfcd80f61b91cf|line=73|copied_alien_english:pole|simon: (Well... pole dance kuch khaas zabardast nahi hai.)
+x-episode3/x-ep3_04_challenge.rpy|slot=f3139eda6e9e05b53dc1|line=89|copied_alien_english:pole,dance|devilla: Kya tum chahte ho ki main tumhare pole pe bhi dance karu?
+x-episode3/x-ep3_04_challenge.rpy|slot=ddc8be14d9131fca66a7|line=260|copied_alien_english:affectionate,caring|simon: (Woh zyada affectionate aur caring lagti hai.)
+x-episode3/x-ep3_04_challenge.rpy|slot=af0d9fdea56e8de4b97d|line=545|copied_alien_english:bear|devilla: (Main iski help kar sakti thi, par isne hamara bear khula chhod diya tha.)
+x-episode3/x-ep3_04_challenge.rpy|slot=32ae0c4979ad3727ce43|line=551|copied_alien_english:bear|devilla: (Par hamara bear.)
+x-episode3/x-ep3_04_challenge.rpy|slot=00171a1deb86954b06fb|line=559|copied_alien_english:bear|devilla: Par isne hamare bear ke sath galat kiya.
+x-episode3/x-ep3_05_dylan_bike.rpy|slot=587935c99f959d37eac1|line=16|copied_alien_english:vintage,wheels|dylan: Mujhe vintage wheels kaafi pasand hain.
+x-episode3/x-ep3_06_cafe.rpy|slot=3df3f025d4e441fb426c|line=131|copied_alien_english:traffic|simon: ... Raste mein traffic mein fas gaya tha?
+x-episode3/x-ep3_07_cafe2.rpy|slot=52a5e757960f6361dc7b|line=32|copied_alien_english:member|alyssa: Uska role zyada bada nahi tha aur choreography bhi simple hai. Par hume stage par har ek member chahiye.
+x-episode3/x-ep3_07_cafe2.rpy|slot=fbd5ba46e2f24e165fb7|line=40|copied_alien_english:dancer|simon: Wese, tum dancer toh kamaal ki ho.
+x-episode3/x-ep3_07_cafe2.rpy|slot=17f4a4dd10871e76f834|line=61|copied_alien_english:dance|simon: Tum nahi chahogi ki main dance mein Tyler ki jagah lun, hai na?
+x-episode3/x-ep3_07_cafe2.rpy|slot=9df4069866c7c161fda9|line=65|copied_alien_english:perform|alyssa: Par thodi training ke baad, tum itne ache ho sakte ho ki agle hafte humare sath stage par perform kar sako.
+x-episode3/x-ep3_08_bookstore.rpy|slot=f2b142dfd7bea8174159|line=38|copied_alien_english:author,announce,retire|chloe: Author ne is event ko use karke announce kiya ki wo retire ho rahe hain.
+x-episode3/x-ep3_08_bookstore.rpy|slot=6c3c84c02d5a556b9311|line=41|copied_alien_english:favorite|dylan: Toh tumhari favorite detective series khatam ho gayi? Tum apni khud ki detective story kyun nahi likh leti?
+x-episode3/x-ep3_08_bookstore.rpy|slot=f6dc8a51e17cb458b273|line=54|copied_alien_english:writer|simon: Books ke liye tumhara shauk pehle se hi itna tagda hai, toh mujhe lagta hai tum ek shandar writer ban sakte ho!
+x-episode3/x-ep3_08_bookstore.rpy|slot=ef2669023dae9b207af4|line=67|copied_alien_english:writer|simon: Writer banna sach mein bahut mushkil hai, aur jab tak tum famous na ho jao, isme paise nahi milte.
+x-episode3/x-ep3_08_bookstore.rpy|slot=0f03df5579bcc11bc1b5|line=69|copied_alien_english:writer|chloe: Tum theek keh rahe ho. Mujhe nahi lagta main ek acchi writer ban paungi.
+x-episode3/x-ep3_08_bookstore.rpy|slot=adaaf69fa5eb38e8d96e|line=73|copied_alien_english:writer,adventures|dylan: Waise, tum writer bano ya na bano, apne adventures khud jee sakte ho.
+x-episode3/x-ep3_08_bookstore.rpy|slot=11a25f6648a77c06a9da|line=89|copied_alien_english:notebook|chloe: Main apne doorbeen aur notebook saath la sakti hu!
+x-episode3/x-ep3_11_susanhome.rpy|slot=24147e52ee205e320e32|line=13|copied_alien_english:drone|chloe: Tab tak, main apne drone se sab kuch check kar lungi.
+x-episode3/x-ep3_20a_vanbear.rpy|slot=b12cd3b646d56219a97d|line=55|copied_alien_english:drone|simon: Tumhe kya lagta hai, drone se check kar sakti ho kya?
+x-episode3/x-ep3_20a_vanbear.rpy|slot=b1fdf500c7d1219f61a7|line=188|copied_alien_english:flashing|simon: (Lagta hai wahan ki flashing lights dekh-dekh kar is bechare ka dimaag hil gaya hoga!)
+x-episode3/x-ep3_25_chloetalk.rpy|slot=902b54e0000aa2fb5b5d|line=96|copied_alien_english:regret|simon: Par koi bad feeling nahi hai. Aur koi regret bhi nahi.
+x-episode3/x-ep3_27_dylanbus.rpy|slot=3ab73499ff1ee5132335|line=24|copied_alien_english:accent|simon: (Yeh Chloe ke bilkul bagal mein rehta hai, phir bhi isko fake accent par shaq nahi hua?)
+x-episode3/x-ep3_29_ending.rpy|slot=487ba502ef7a0c7ebd9d|line=9|copied_alien_english:intercom|simon: (Actually ye achha hi hua. Main intercom ko chhod kar seedha door pe chalta hu...)
+x-episode4/x-ep4_01_lunch2.rpy|slot=e3afe7c353ffd762567d|line=99|copied_alien_english:barbecue|sam: Toh, tumhe barbecue pasand hai?
+x-episode4/x-ep4_01_lunch2.rpy|slot=4215ae7889d23dbc5d75|line=171|copied_alien_english:grill|sam: Jaise ye grill hi dekh lo. Mujhse ye fix hi nahi ho rahi.
+x-episode4/x-ep4_04_julialunch.rpy|slot=92e43f579675c15bf050|line=60|copied_alien_english:little|julia: Jaise: Hey, pretty little thing, main be-ghar hu, toh kya main tumhare bed ko share kar sakti hu?
+x-episode4/x-ep4_05_emilyvisit.rpy|slot=840d82b9d4a7fe5b10c5|line=120|copied_alien_english:foreplay|simon: (Agar foreplay itna kamaal ka hai... toh socho sex kaisa hoga...)
+x-episode4/x-ep4_09_susanhome.rpy|slot=f80f5105b9cf28cde988|line=103|copied_alien_english:uncle|sue: Toh kya ye tumhari hi galti thi ki mere uncle...
+x-episode4/x-ep4_09_susanhome.rpy|slot=90f71410be6c45482d2a|line=231|copied_alien_english:drone|simon: Asal mein, humne ek drone use kiya tha.
+x-episode4/x-ep4_09_susanhome.rpy|slot=7bbd550899575ad4ce33|line=284|copied_alien_english:uncle|sue: Charlie uncle ka isse koi lena-dena nahi tha. Itna toh main keh sakti hu!
+x-episode4/x-ep4_09_susanhome.rpy|slot=96c4092a0b941dc08b3a|line=368|copied_alien_english:uncle|sue: Main bas yeh jaanna chahti hu ki mere uncle ke sath kya hua tha!
+x-episode4/x-ep4_09_susanhome.rpy|slot=2141bf3f45f980c53b47|line=478|copied_alien_english:drones|susan: Main bas yeh sure karna chahti thi ki mere sar ke upar koi drones toh nahi udd rahe.
+x-episode4/x-ep4_09_susanhome.rpy|slot=c7647aff6d1153589681|line=513|copied_alien_english:dance|simon: (Maine Alyssa ko bola tha ki main uske group ke saath dance karunga.)
+x-episode4/x-ep4_11_suetalk.rpy|slot=df2fc2e341fb78edc9ac|line=28|copied_alien_english:past|sue: Toh matlab tumhe apna past bilkul yaad nahi hai.
+x-episode4/x-ep4_11_suetalk.rpy|slot=f7346c46145efddab7e0|line=52|copied_alien_english:driving|sue: Par usse pehle, main tumhe driving ki kuch baatein sikhaungi.
+x-episode4/x-ep4_11_suetalk.rpy|slot=bd52e69f4703f0753bf3|line=65|copied_alien_english:road|sue: Aur tension mat lo. Main tumhe road pe drive nahi karne dungi.
+x-episode4/x-ep4_11_suetalk.rpy|slot=8e42d9205b85297699e4|line=163|copied_alien_english:uncle|sue: Mere family mein sirf Uncle Charlie hi ek aise insaan the jo mujhe hasaate the.
+x-episode4/x-ep4_11_suetalk.rpy|slot=8705ace771fdbc5388f4|line=310|copied_alien_english:fathers|sue: Mujhe lagta hai hum dono hi apne fathers ke peeche pagal hain.
+x-episode4/x-ep4_13_hometoschool.rpy|slot=688e56de4da7f1d5dede|line=147|copied_alien_english:dance,studio|alyssa: Agar kuch din ki baat hai, toh tum dance studio mein ruk sakte ho.
+x-episode4/x-ep4_13_hometoschool.rpy|slot=48579714a067bb58c9d8|line=197|copied_alien_english:charity|simon: Yeh event... kya woh charity party hai?
+x-episode4/x-ep4_13_hometoschool.rpy|slot=cc0b27cbaffab3ab8c22|line=240|copied_alien_english:studio|alyssa: Isse studio ko kaafi acchi publicity mil jayegi.
+x-episode4/x-ep4_16_university.rpy|slot=43e524153e5b6da7869e|line=373|copied_alien_english:charity,ball|simon: (Mujhe abhi Alyssa se bhi milna tha aur charity ball mein jaane ka koi tarika nikalna tha.)
+x-episode4/x-ep4_17_alyssadance.rpy|slot=abe69cc9d26ed33cf157|line=35|copied_alien_english:studio|alyssa: Main bas chahti hu ki sab kuch theek se ho jaye taaki main is dance studio ko aur time de saku.
+x-episode4/x-ep4_18_alyssasex.rpy|slot=fa5f0dce2d92e48abc26|line=18|copied_alien_english:boys|alyssa: Tum boys' locker room jao, aur main girls' mein jaati hu.
+x-episode4/x-ep4_18_alyssasex.rpy|slot=19e18f73daea5d7985f7|line=25|copied_alien_english:cafe|alyssa: Mujhe abhi tak yaad hai jis din café mein tumne mujhe dance karte hue dekha tha.
+x-episode4/x-ep4_18_alyssasex.rpy|slot=8228fcc992a979506fd9|line=70|copied_alien_english:past|alyssa: Tum jaise ho, waise hi ho. Past se koi fark nahi padta.
+x-episode4/x-ep4_18_alyssasex.rpy|slot=59da6d9d77f4f71e234f|line=103|copied_alien_english:cafe|alyssa: Humari pehli mulaqat café mein hui thi. Tum use pehli date maan sakte ho.
+x-episode4/x-ep4_18_alyssasex.rpy|slot=3718c5e200edfc6b9174|line=448|copied_alien_english:athlete|simon: (Iska body ek athlete jaisa hai. Is position ke liye ekdum perfect hai!)
+x-episode5/x-ep5_01_intro.rpy|slot=9dabcea5bd1833cb42dc|line=28|copied_alien_english:mask|simon: Main wohi mask pehnunga jo mujhe dad ke samaan mein mila tha.
+x-episode5/x-ep5_01_intro.rpy|slot=df4354048adde0d3338d|line=34|copied_alien_english:masquerade,ball|simon: Yeh ek masquerade ball hai.
+x-episode5/x-ep5_04_sueday.rpy|slot=2d62bbfed0fa0daa88d1|line=34|copied_alien_english:charity|sue: Woh charity event.
+x-episode5/x-ep5_05_chloeday.rpy|slot=d1412b7b716b27366e79|line=52|copied_alien_english:scary|chloe: Pehle wo scary tha, phir funny laga, aur ab... well...
+x-episode5/x-ep5_05_chloeday.rpy|slot=b1b1ea56c05ff65b9f59|line=74|copied_alien_english:charity|chloe: Ye charity party ki guest list hai.
+x-episode5/x-ep5_05_chloeday.rpy|slot=fd0cad9d755bce457bfc|line=87|copied_alien_english:dance|simon: Alyssa ka dance group bhi is list mein hai.
+x-episode5/x-ep5_07_alyssaday.rpy|slot=6e3ec1ae478d70358918|line=35|copied_alien_english:charity,dance|simon: Sahi hai. Jaise charity event wale dance performance ke liye.
+x-episode5/x-ep5_07_alyssaday.rpy|slot=ef7f3adc7c5688ef2bd7|line=42|copied_alien_english:charity|simon: Mujhe pata chala ki woh charity event mere father ki yaad mein rakhi gayi hai - ek tarah se.
+x-episode5/x-ep5_07_alyssaday.rpy|slot=af67fa9e2ca402f58628|line=69|copied_alien_english:dance|alyssa: Par main ek baar us party mein gayi thi, apne group ko wahan dance perform karane ki koshish karne.
+x-episode5/x-ep5_07_alyssaday.rpy|slot=13ae63678c7a38328f22|line=82|copied_alien_english:entry|alyssa: Kitni acchi baat hai ki humaare saath tumhaari entry pehle se pakki hai!
+x-episode5/x-ep5_08_universitydylan.rpy|slot=0e3d144f7ef82629cb16|line=81|copied_alien_english:semester|simon: (Shayad semester ki shuruat hai, isliye hoga...)
+x-episode5/x-ep5_09_universityclass.rpy|slot=0af5289332f977d6b0bf|line=36|copied_alien_english:world,overview|professor: Apni pehli class mein, hum world economics ka overview dene wale hain...
+x-episode5/x-ep5_09_universityclass.rpy|slot=cfd42b647bac94004613|line=86|copied_alien_english:lecture|professor: [name], kya tum mera lecture dhyan se sun rahe the...
+x-episode5/x-ep5_09_universityclass.rpy|slot=f09ff6cd9e585bccc39f|line=118|copied_alien_english:politics|simon: International politics, zaroor.
+x-episode5/x-ep5_09_universityclass.rpy|slot=a43726c5831410243984|line=124|copied_alien_english:political|professor: Political science ki class theek bagal wale room mein hai.
+x-episode5/x-ep5_09_universityclass.rpy|slot=43f639ad405d46d671b9|line=131|copied_alien_english:world|simon: Yeh world economics ke baare mein kuch tha.
+x-episode5/x-ep5_09_universityclass.rpy|slot=86f69114d4a918244023|line=133|copied_alien_english:world|professor: World economics, hein...?
+x-episode5/x-ep5_10_afterclass.rpy|slot=216eadbf81dba60746bc|line=100|copied_alien_english:candidate|angela: Main tumhe apni pehli candidate se milati hu.
+x-episode5/x-ep5_10_afterclass.rpy|slot=2e8f5369cbe25dfde765|line=140|copied_alien_english:ethics|gabby: Hamari agali class ethics ki hai.
+x-episode5/x-ep5_11_gabbyclass.rpy|slot=018ef512d1e9651d6dec|line=28|copied_alien_english:charity|simon: (Sam... woh photo... woh charity gala... mere dad...)
+x-episode5/x-ep5_12_gabbysex.rpy|slot=cc4cb4f3075c072959e4|line=172|copied_alien_english:classroom|simon: (Classroom ke andar ek college girl ka mera lund chusna kuch alag hi maza de raha hai.)
+x-episode5/x-ep5_12_gabbysex.rpy|slot=6ebb88a6188f4ecbe7db|line=547|copied_alien_english:scholarship|gabby: Agar usne humein dhoond liya, toh meri scholarship chali jayegi.
+x-episode5/x-ep5_13_universityend.rpy|slot=bedef14054af896446f1|line=39|copied_alien_english:charity,ball|simon: (Waise bhi, kal charity ball hai, toh subah uthte hi mera schedule busy hone wala hai.)
+x-episode5/x-ep5_14_angels.rpy|slot=783c6f11f846c83ee8d4|line=23|copied_alien_english:champion|devilla: Arre champion.
+x-episode5/x-ep5_14_angels.rpy|slot=9dd831d6afaa63afc1d8|line=141|copied_alien_english:tiger|devilla: Whoa, whoa. Shant ho ja, tiger!
+x-episode5/x-ep5_14_angels.rpy|slot=bff0c7bd3c665f6fd0a5|line=147|copied_alien_english:charity,escorts|devilla: Hamari ek charity event ke liye escorts bhejne ki deal hoti hai.
+x-episode5/x-ep5_14_angels.rpy|slot=b0648251e9d22f4cf68a|line=167|copied_alien_english:charity|devilla: Tumhe charity event mein kya kaam hai?
+x-episode5/x-ep5_14_angels.rpy|slot=d180ea1d1074fce3d0b6|line=185|copied_alien_english:request|devilla: Par Angela yehi keh rahi thi ki yeh ek achhi request hai aur tum isse behtar ke haqdaar ho.
+x-episode5/x-ep5_16_lilyhome.rpy|slot=420718a964c1c83dbfcd|line=100|copied_alien_english:charity,ball|simon: Susan ne mujhe Sam ke saath unke kaam-dhaandh aur charity ball ke baare mein bataya tha.
+x-episode5/x-ep5_17_lilysex.rpy|slot=9f5a61f516208d2af06b|line=93|copied_alien_english:consequences|lily: ...Jise kisi cheez ke consequences ki fikar karne ki zarurat na pade.
+x-episode5/x-ep5_17_lilysex.rpy|slot=b9d1d33c886e1d2fc6a6|line=102|copied_alien_english:consequences|lily: Main in sab ke consequences ko accept karti hoon.
+x-episode5/x-ep5_18_afterlily.rpy|slot=bdc6d880931b55e5fd0f|line=31|copied_alien_english:charity,ball|simon: (Ya us charity ball ke baare mein?)
+x-episode5/x-ep5_19_fratparty.rpy|slot=30e5d32bac3a73797e2d|line=287|copied_alien_english:pong|dylan: *Whispers.* Phir hum beer pong khel sakte hain. Main tumhe match ke liye challenge karna chahta hu.
+x-episode5/x-ep5_20_beerpong.rpy|slot=063647501c8abcefbaf5|line=272|copied_alien_english:shots|sue: ... Ya phir unhe do shots lene padenge.
+x-episode5/x-ep5_21_maddylan.rpy|slot=6c0c649bc8f781377af9|line=128|copied_alien_english:balcony|julia: Balcony mein.
+x-episode5/x-ep5_21_maddylan.rpy|slot=f5e1fc0722fcbf6760b5|line=130|copied_alien_english:balcony|simon: Balcony mein?
+x-episode5/x-ep5_22_juliaroof.rpy|slot=29a7bb01d905857c81d4|line=9|copied_alien_english:balcony|simon: (Lagta hai yeh Bruce ke bedroom ki balcony hai.)
+x-episode5/x-ep5_22_juliaroof.rpy|slot=438804b33e48fabd1a2b|line=24|copied_alien_english:competition|simon: Mujhe lagta hai aaj ke liye mera competition quota poora ho gaya hai.
+x-episode5/x-ep5_22_juliaroof.rpy|slot=ac5a62db797ea9670c24|line=30|copied_alien_english:glitch|julia: Bina kisi controller glitch ka fayda uthaye game khelna utna mazedaar nahi hota, hai na?
+x-episode5/x-ep5_23_juliasex.rpy|slot=a6fda35cad4c2fa56d7b|line=213|copied_alien_english:traffic|julia: Ekdum traffic light ki tarah.
+x-episode5/x-ep5_23_juliasex.rpy|slot=bd61e379b3e28882f56b|line=254|copied_alien_english:color|simon: Toh mujhe koi color batao.
+x-episode5/x-ep5_23_juliasex.rpy|slot=742411f1c99b960425cc|line=273|copied_alien_english:traffic|julia: Traffic light ki tarah, yaad hai na?
+x-episode5/x-ep5_23_juliasex.rpy|slot=0f60961bc8fea7c4c735|line=402|copied_alien_english:colors|simon: Kya un colors ka matlab yeh tha?
+x-episode5/x-ep5_24_nextday.rpy|slot=c6b5d7e91728c49bb091|line=43|copied_alien_english:unread|simon: 97 unread messages?!
+x-episode5/x-ep5_24_nextday.rpy|slot=dfe7c4b90304479ab50a|line=60|copied_alien_english:dance|simon: Mere dance group se bhi messages aaye hain.
+x-episode5/x-ep5_24_nextday.rpy|slot=34c06506d268a2013d50|line=61|copied_alien_english:ball|simon: Ball se pehle mujhe unse milna hi padega.
+x-episode5/x-ep5_24_nextday.rpy|slot=3c5e9095f533143151c9|line=63|copied_alien_english:dance|bruce: Lagta hai tum dance ko lekar kaafi serious ho.
+x-episode5/x-ep5_24_nextday.rpy|slot=6263987a1d8c290b686d|line=77|copied_alien_english:charity|simon: Aaj raat mujhe ek charity event mein jaana hai.
+x-episode5/x-ep5_25_preball.rpy|slot=c5306e056b350c407129|line=6|copied_alien_english:dance|simon: (Lagta hai Alyssa ne mera dance uniform ready rakha hoga.)
+x-episode5/x-ep5_25_preball.rpy|slot=c02cc6449516049749d9|line=47|copied_alien_english:payment|devilla: Isse bas advance payment samajh lo.
+x-episode5/x-ep5_26_theball.rpy|slot=bb8bc1bc1dd833a15fbe|line=7|copied_alien_english:dance|simon: (Plan ye hai ki Alyssa ki dance team ke sath party ke andar ghusna hai.)
+x-episode5/x-ep5_26_theball.rpy|slot=2849b61e2ccca8fe35c9|line=26|copied_alien_english:dance|alyssa: Dance hall mein aao.
+x-episode5/x-ep5_26_theball.rpy|slot=a971a79bd5fa72996d8c|line=62|copied_alien_english:dance|alyssa: Pata hai mujhe. Hum apna dance karenge, uske baad tum free ho ghumne ke liye.
+x-episode5/x-ep5_26_theball.rpy|slot=4c4e8a4dd320356f87f2|line=71|copied_alien_english:charity|simon: (Charity party.)
+x-episode5/x-ep5_26_theball.rpy|slot=6677596446ecc14820b0|line=83|copied_alien_english:dance|alyssa: Jab hum dance karenge toh sabki nazrein hum par hi hongi.
+x-episode5/x-ep5_26_theball.rpy|slot=8b3438648a573949338a|line=92|copied_alien_english:dance|susan: Dance performance shuru hone wali hai!
+x-episode5/x-ep5_26_theball.rpy|slot=d87adb18adfa1be46b62|line=118|copied_alien_english:dance|susan: Jaldi hi hum aur bhi music aur dance ke sath aage badhenge.
+x-episode5/x-ep5_26_theball.rpy|slot=3d6e1ada4d253afaad6d|line=183|copied_alien_english:charity|simon: (Woh charity party.)
+x-episode5/x-ep5_26_theball.rpy|slot=f3ba955305cdea84b84f|line=268|copied_alien_english:mask|simon: Tumhe kaise pata? Maine chehra chhupane wala mask pehna hua hai.
+x-episode5/x-ep5_26_theball.rpy|slot=fe2d98daac25589ecf06|line=279|copied_alien_english:masks|simon: (Itni saari party mein sabne masks pehne hain, wo mujhe nahi dhoond paayga.)
+x-episode5/x-ep5_27_chase.rpy|slot=8219cbbcd632fda9bd17|line=7|copied_alien_english:mask|simon: (Mask ki wajah se thoda bachav hai, par agar woh zyada paas aayi toh mujhe pehchaan legi.)
+x-episode5/x-ep5_27_chase.rpy|slot=37ac7e2fd03323943804|line=28|copied_alien_english:arms|customer: Mujhe laga hi tha ki yeh strong arms kahin dekhe hue hain!
+x-episode5/x-ep5_28_blackout.rpy|slot=ce68bf019168f8cb61ea|line=72|copied_alien_english:impulsive|simon: ...bohot impulsive aur aggressive tha.

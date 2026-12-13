@@ -1,0 +1,34 @@
+x-episode1/x-ep1_02_meet_lily.rpy|slot=809ef16f644a06ecebe2|line=210|UNTRANSLATED|lily: Lily Alderson.
+x-episode1/x-ep1_02_meet_lily.rpy|slot=92fc87357876175316a6|line=228|UNTRANSLATED|simon: Thank you, Mrs. Alderson.
+x-episode1/x-ep1_06_bookstore.rpy|slot=7061636ffdad7c63d6b9|line=105|UNTRANSLATED|narrator: Non-fiction
+x-episode1/x-ep1_11_meet_emily.rpy|slot=aff411a6c872c9456076|line=59|UNTRANSLATED|n: Improvise. Adapt. Overcome.
+x-episode1/x-ep1_11_meet_emily.rpy|slot=3866c41811ee63a8eb48|line=66|UNTRANSLATED|n: Good luck!
+x-episode1/x-ep1_27_julia_call.rpy|slot=38527e79c7e61fc8e02d|line=10|UNTRANSLATED|julia: Heeeyy, Twinkle Toes!
+x-episode2/x-ep2_03_emily.rpy|slot=e4051cfa9f7f3e1575ae|line=37|UNTRANSLATED|emily: Oh! Thanks, neighbor.
+x-episode2/x-ep2_05_the_game.rpy|slot=eef94293bc367e6ac8db|line=16|UNTRANSLATED|narrator: Best friends
+x-episode2/x-ep2_05_the_game.rpy|slot=79c836186a5090f5be23|line=19|UNTRANSLATED|narrator: Friends with benefits
+x-episode2/x-ep2_05_the_game.rpy|slot=c9d002c9cf1267e72d9f|line=39|UNTRANSLATED|julia: Hey, Twinkle Toes!
+x-episode2/x-ep2_09_ending.rpy|slot=c2fc1a0c5d5d6bc76e73|line=82|UNTRANSLATED|simon: Charlie? Charlie?!
+x-episode3/x-ep3_08_bookstore.rpy|slot=287380c096829422bd2f|line=26|UNTRANSLATED|chloe: Oh. Hi, guys.
+x-episode3/x-ep3_21_susanlily.rpy|slot=6419f10926471f8cdf21|line=30|UNTRANSLATED|simon: (Toys... Hehe.)
+x-episode4/x-ep4_04_julialunch.rpy|slot=ea30355535e3b5ab62ce|line=9|UNTRANSLATED|julia: Twinkle Toes!!
+x-episode4/x-ep4_16_university.rpy|slot=1c4f3b8cb70fb1472dbc|line=178|UNTRANSLATED|julia: Heeey, Twinkle T-
+x-episode5/x-ep5_03_juliaday.rpy|slot=8598012f166b05c28b8e|line=8|UNTRANSLATED|julia: Good morning, Twinkle Toes!
+x-episode5/x-ep5_08_universitydylan.rpy|slot=ec2e24a868f76fb9c0ef|line=112|UNTRANSLATED|simon: Introduction to Economics.
+x-episode5/x-ep5_09_universityclass.rpy|slot=f9a3118102b719f0accd|line=30|UNTRANSLATED|dylan: Hello, professor.
+x-episode5/x-ep5_09_universityclass.rpy|slot=79663693b8b7645cb27e|line=76|UNTRANSLATED|dylan: Oh. Hello, ma'am.
+x-episode5/x-ep5_09_universityclass.rpy|slot=b206fa25fea279980743|line=112|UNTRANSLATED|narrator: International politics
+x-episode5/x-ep5_09_universityclass.rpy|slot=aff54417bb6edbbfd9ef|line=120|UNTRANSLATED|professor: International... politics?
+x-episode5/x-ep5_09_universityclass.rpy|slot=44bb5a7107c73ae72037|line=150|UNTRANSLATED|dylan: World economics.
+x-episode5/x-ep5_10_afterclass.rpy|slot=53af900c50bad95f86ea|line=114|UNTRANSLATED|angela: The Hell Angels!
+x-episode5/x-ep5_13_universityend.rpy|slot=ee232e0def2e40a7dd0a|line=51|UNTRANSLATED|julia: TWINKLE TOES!
+x-episode5/x-ep5_19_fratparty.rpy|slot=f1579814dd29ec1c9220|line=119|UNTRANSLATED|simon: Dance Dance Supreme!
+x-episode5/x-ep5_19_fratparty.rpy|slot=07b3e4cb10010c8bf489|line=220|UNTRANSLATED|bruce: Ouch, Heather!
+x-episode5/x-ep5_23_juliasex.rpy|slot=0491c2702d820e8161c5|line=297|UNTRANSLATED|julia: Green! Green!
+x-episode5/x-ep5_23_juliasex.rpy|slot=66b05845703eeca50ed7|line=318|UNTRANSLATED|julia: Green, green... green!
+x-episode5/x-ep5_23_juliasex.rpy|slot=14dae1452198bce12ef4|line=400|UNTRANSLATED|julia: Pink, white, blue...
+x-episode5/x-ep5_24_nextday.rpy|slot=144d60b45db053cd9298|line=38|UNTRANSLATED|simon: Thanks, Bruce.
+x-episode5/x-ep5_24_nextday.rpy|slot=76cf5d9d653c63b746a1|line=126|UNTRANSLATED|simon: Thanks, Bruce.
+x-episode5/x-ep5_27_chase.rpy|slot=85d6da3bbe0ec78e1ebe|line=18|UNTRANSLATED|simon: (Tense...? Oh no.)
+x-episode5/x-ep5_27_chase.rpy|slot=366eaa72a69562382dc6|line=85|UNTRANSLATED|simon: Fuck! Sam?!
+x-episode5/x-ep5_27_chase.rpy|slot=83914fa54600cfefec6e|line=160|UNTRANSLATED|emily: Ta-da.
